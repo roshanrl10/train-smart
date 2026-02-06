@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+*.env
+.env
+
+# Build
+dist/
+build/
+*.log
+
+# PyC
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+
+generate_commits.ps1
