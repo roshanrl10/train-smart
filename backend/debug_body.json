@@ -1,0 +1,13 @@
+{
+  "name": "Test Skill",
+  "category": "Dribbling",
+  "difficulty": "Beginner",
+  "description": "Test Description",
+  "level": "Atomic",
+  "steps": [
+    {
+      "step_number": "1",
+      "description": "Step 1 Instruction"
+    }
+  ]
+}
